@@ -1,0 +1,113 @@
+{
+  "settings": {
+    "cancel": "キャンセル",
+    "save": "保存",
+    "replace": "変更",
+    "add": "追加",
+    "remove": "削除",
+    "watchlist": {
+      "searching": "検索中…",
+      "noResults": "見つかりません",
+      "manual": "入力どおり追加",
+      "liquidity": "流動性 %{value}"
+    },
+    "crypto": {
+      "footnote": "切り替えると、それまでの取引所のペアはウォッチリストから外れます。",
+      "exchange": "暗号資産取引所",
+      "page": "市場データ"
+    },
+    "holdings": {
+      "title": "保有資産の同期",
+      "notSet": "未設定",
+      "apiKey": "API Key",
+      "apiSecret": "API Secret",
+      "secretKey": "Secret Key",
+      "passphrase": "Passphrase",
+      "create": "%{exchange} で API キーを作成",
+      "footnote": "読み取り専用の API キーを使用してください。",
+      "footnoteKeys": "キーはこのコンピュータにのみ保存されます。",
+      "page": "アカウント"
+    },
+    "stocks": {
+      "footnote": "入力すると、米国株・香港株・中国 A 株を追加できます。",
+      "appKey": "App Key",
+      "appSecret": "App Secret",
+      "accessToken": "Access Token",
+      "signingIn": "%{source} にログイン中…",
+      "noAccess": "相場の閲覧権限なし",
+      "checkAccess": "相場の閲覧権限を確認",
+      "getKeys": "%{source} の開発者センターで取得"
+    },
+    "ths": {
+      "connect": "接続",
+      "disconnect": "切断",
+      "markets": "A 株、指数、セクター、上場投信",
+      "footnote": "同花順公式 CLI をインストールし、「接続」を押してください。",
+      "install": "導入ガイド",
+      "authorizing": "接続中です。ブラウザで認証を完了してください。",
+      "enabled": "切断すると Candlewick での相場取得だけが停止します。"
+    },
+    "onchain": {
+      "title": "CoinGecko",
+      "footnote": "任意。プールのローソク足と約定が自分の枠で取得されます。",
+      "footnote2": "有料プランは更新が速くなります。",
+      "getKey": "CoinGecko API キーを取得",
+      "field": "API キー",
+      "checking": "キーを確認中…",
+      "check": "再確認",
+      "demo": "Demo プラン",
+      "demoLimits": "毎分 100 回 · 毎月 10,000 回",
+      "paid": "%{plan} プラン",
+      "paidLimits": "毎分 %{per_minute} 回 · 今月の残り %{remaining} / %{monthly}",
+      "paceDemo": "ローソク足は安定。約定の更新はキーなしと同じ。",
+      "pacePaid": "約定は 10 秒ごと、24 時間レンジは 5 分ごとに更新されます。",
+      "failed": "うまくいきませんでした。もう一度お試しください。"
+    },
+    "display": {
+      "currencyUnavailable": "通貨を切り替えられませんでした。もう一度お試しください。",
+      "currency": "資産の表示通貨",
+      "title": "メニューバー",
+      "showSymbol": "銘柄名を表示",
+      "showChange": "騰落率を表示",
+      "redUp": "上昇を赤、下落を緑で表示",
+      "title_windows": "タスクバー",
+      "source": "メニューバーに表示",
+      "source_windows": "タスクバーに表示",
+      "none": "表示しない",
+      "totalHoldings": "総資産"
+    },
+    "general": {
+      "title": "一般",
+      "language": "言語",
+      "system": "システムに合わせる",
+      "loginItem": "ログイン時に開く",
+      "loginItem_windows": "Windows の起動時に開始",
+      "autoUpdate": "自動でアップデート",
+      "agentAccess": "AI アシスタントのアクセス",
+      "agentsCanRead": "%{agents} が相場を読み取り、登録資産を管理できます",
+      "noAgents": "Claude Code、Codex、OpenCode が見つかりません",
+      "english": "English",
+      "chinese": "简体中文",
+      "japanese": "日本語"
+    },
+    "update": {
+      "checkAgain": "もう一度確認",
+      "checkForNew": "新しいバージョンを確認",
+      "unavailable": "アップデートは利用できません",
+      "upToDate": "最新です",
+      "check": "アップデートを確認",
+      "checking": "確認中…",
+      "downloading": "ダウンロード中…",
+      "restartToUpdate": "再起動してアップデート",
+      "restarting": "再起動中…",
+      "checkFailed": "確認に失敗。再試行",
+      "updateFailed": "アップデートに失敗。再試行",
+      "noteDisabled": "このコピーはアプリ内でアップデートできません",
+      "noteUnreachable": "現在アップデートを確認できません。しばらくしてからお試しください",
+      "noteDownloading": "%{version} をダウンロード中…",
+      "noteReady": "%{version} をダウンロードしました。再起動すると反映されます",
+      "noteFailed": "%{version} へのアップデートに失敗しました。もう一度お試しください",
+      "version": "バージョン"
+    }
+  }
+}

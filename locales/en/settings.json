@@ -1,0 +1,113 @@
+{
+  "settings": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "replace": "Replace",
+    "add": "Add",
+    "remove": "Remove",
+    "watchlist": {
+      "searching": "Searching…",
+      "noResults": "No results",
+      "manual": "Add as typed",
+      "liquidity": "%{value} liquidity"
+    },
+    "crypto": {
+      "footnote": "Switching removes the other exchange's pairs from the watchlist.",
+      "exchange": "Crypto exchange",
+      "page": "Market data"
+    },
+    "holdings": {
+      "title": "Holdings sync",
+      "notSet": "Not set",
+      "apiKey": "API Key",
+      "apiSecret": "API Secret",
+      "secretKey": "Secret Key",
+      "passphrase": "Passphrase",
+      "create": "Create an API key on %{exchange}",
+      "footnote": "Use an API key with read-only permissions.",
+      "footnoteKeys": "Keys stay on this computer.",
+      "page": "Accounts"
+    },
+    "stocks": {
+      "footnote": "Fill these in to add US, Hong Kong and China A-share stocks.",
+      "appKey": "App Key",
+      "appSecret": "App Secret",
+      "accessToken": "Access Token",
+      "signingIn": "Signing in to %{source}…",
+      "noAccess": "No quote access",
+      "checkAccess": "Check quote access",
+      "getKeys": "Get them from the %{source} developer center"
+    },
+    "ths": {
+      "connect": "Connect",
+      "disconnect": "Disconnect",
+      "markets": "A-shares, indexes, sectors and listed funds",
+      "footnote": "Install the official Tonghuashun CLI, then click Connect.",
+      "install": "Setup guide",
+      "authorizing": "Connecting. Complete sign-in in your browser.",
+      "enabled": "Disconnecting only turns off quotes in Candlewick."
+    },
+    "onchain": {
+      "title": "CoinGecko",
+      "footnote": "Optional. Pool candles and trades use your own CoinGecko quota.",
+      "footnote2": "Paid plans refresh faster.",
+      "getKey": "Get a CoinGecko API key",
+      "field": "API Key",
+      "checking": "Checking the key…",
+      "check": "Check again",
+      "demo": "Demo plan",
+      "demoLimits": "100 calls a minute · 10,000 a month",
+      "paid": "%{plan} plan",
+      "paidLimits": "%{per_minute} calls a minute · %{remaining} of %{monthly} left this month",
+      "paceDemo": "Candles load reliably; trades refresh as without a key.",
+      "pacePaid": "Trades refresh every 10 s, the day's range every 5 min.",
+      "failed": "That didn't work. Try again."
+    },
+    "display": {
+      "currencyUnavailable": "Couldn't switch currency. Please try again.",
+      "currency": "Portfolio currency",
+      "title": "Menu bar",
+      "showSymbol": "Show symbol",
+      "showChange": "Show change",
+      "redUp": "Red for up, green for down",
+      "title_windows": "Taskbar",
+      "source": "Show in menu bar",
+      "source_windows": "Show in taskbar",
+      "none": "None",
+      "totalHoldings": "Total holdings"
+    },
+    "general": {
+      "title": "General",
+      "language": "Language",
+      "system": "System",
+      "loginItem": "Open at login",
+      "loginItem_windows": "Start with Windows",
+      "autoUpdate": "Update automatically",
+      "agentAccess": "AI assistant access",
+      "agentsCanRead": "%{agents} can read markets and maintain registered holdings",
+      "noAgents": "Couldn't find Claude Code, Codex or OpenCode",
+      "english": "English",
+      "chinese": "简体中文",
+      "japanese": "日本語"
+    },
+    "update": {
+      "checkAgain": "Check again",
+      "checkForNew": "Check for a new version",
+      "unavailable": "Updates unavailable",
+      "upToDate": "Up to date",
+      "check": "Check for updates",
+      "checking": "Checking…",
+      "downloading": "Downloading…",
+      "restartToUpdate": "Restart to update",
+      "restarting": "Restarting…",
+      "checkFailed": "Check failed, retry",
+      "updateFailed": "Update failed, retry",
+      "noteDisabled": "This copy can't update itself",
+      "noteUnreachable": "Can't check for updates right now. Try again later.",
+      "noteDownloading": "Downloading %{version}…",
+      "noteReady": "%{version} is ready and takes over on restart",
+      "noteFailed": "Couldn't update to %{version}. Try again.",
+      "version": "Version"
+    }
+  }
+}
